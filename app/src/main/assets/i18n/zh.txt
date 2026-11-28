@@ -1962,3 +1962,21 @@ Quitar el acceso	移除快捷方式
 No se pudo abrir la app. Déjala presionada para elegir otra.	无法打开该应用。长按可选择其他应用。
 Está oculta en Barra de apps → Diseño de la barra. A los costados, las tarjetas llegan hasta abajo.	已在「应用栏 → 栏布局」中隐藏。放在两侧时，卡片会延伸到底部。
 A los costados, las tarjetas llegan hasta abajo.	放在两侧时，卡片会延伸到底部。
+Ventanas de apps	应用窗口
+Añadir una ventana	添加窗口
+Abre otra app dentro de una tarjeta que puedes mover y agrandar. Arrastra la barra de título para moverla y la esquina inferior derecha para cambiar el tamaño. Hace falta root y Android 8 o superior.	在可移动、可缩放的卡片里打开其他应用。拖动标题栏可移动，拖动右下角可调整大小。需要 root，且系统为 Android 8 或更高版本。
+¿Qué app quieres abrir en la ventana?	要在窗口中打开哪个应用？
+Ya hay el máximo de ventanas (4)	窗口数量已达上限（4 个）
+Cerrar la ventana	关闭窗口
+Cambiar la app o cerrar la ventana	更换应用或关闭窗口
+Ventana de app	应用窗口
+Sin app	未选择应用
+Se necesitan permisos de root para mostrar otras apps dentro de una tarjeta. En esta pantalla no hay root o se denegó el permiso.	要在卡片内显示其他应用，需要 root 权限。此设备没有 root，或权限被拒绝。
+Esta función necesita Android 4.4 o superior	此功能需要 Android 4.4 或更高版本
+Abriendo…	正在打开…
+No se pudo abrir la app en la tarjeta	无法在卡片中打开该应用
+Reintentar	重试
+Abrir a pantalla completa	全屏打开
+Elige una app	选择一个应用
+El sistema no permitió crear la pantalla virtual	系统不允许创建虚拟屏
+Esta versión de Android no permite abrir la app dentro de la tarjeta (hace falta Android 8 o superior, con root).	此 Android 版本无法在卡片内打开应用（需要 Android 8 或更高版本，并具有 root）。
