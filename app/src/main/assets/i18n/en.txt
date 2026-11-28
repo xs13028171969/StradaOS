@@ -1966,3 +1966,21 @@ Quitar el acceso	Remove shortcut
 No se pudo abrir la app. Déjala presionada para elegir otra.	Couldn't open the app. Long-press it to choose another one.
 Está oculta en Barra de apps → Diseño de la barra. A los costados, las tarjetas llegan hasta abajo.	It's hidden in App bar → Bar layout. On the sides, the cards reach all the way down.
 A los costados, las tarjetas llegan hasta abajo.	On the sides, the cards reach all the way down.
+Ventanas de apps	App windows
+Añadir una ventana	Add a window
+Abre otra app dentro de una tarjeta que puedes mover y agrandar. Arrastra la barra de título para moverla y la esquina inferior derecha para cambiar el tamaño. Hace falta root y Android 8 o superior.	Open another app inside a card you can move and resize. Drag the title bar to move it and the bottom-right corner to resize it. Root and Android 8 or later are required.
+¿Qué app quieres abrir en la ventana?	Which app do you want to open in the window?
+Ya hay el máximo de ventanas (4)	You already have the maximum of 4 windows
+Cerrar la ventana	Close the window
+Cambiar la app o cerrar la ventana	Change the app or close the window
+Ventana de app	App window
+Sin app	No app
+Se necesitan permisos de root para mostrar otras apps dentro de una tarjeta. En esta pantalla no hay root o se denegó el permiso.	Root access is needed to show other apps inside a card. This screen has no root, or permission was denied.
+Esta función necesita Android 4.4 o superior	This feature needs Android 4.4 or later
+Abriendo…	Opening…
+No se pudo abrir la app en la tarjeta	Couldn't open the app in the card
+Reintentar	Try again
+Abrir a pantalla completa	Open full screen
+Elige una app	Choose an app
+El sistema no permitió crear la pantalla virtual	The system didn't allow creating the virtual display
+Esta versión de Android no permite abrir la app dentro de la tarjeta (hace falta Android 8 o superior, con root).	This Android version can't open the app inside the card (Android 8 or later with root is required).

@@ -1459,6 +1459,8 @@ public class Main extends Activity {
         refreshStates();
         updateStatusIcons();
         showWeather();
+        float canvasW = vertical ? 720f : (1024f + (sideDock ? RAIL + 8 : 0) + ex);
+        AppWins.attach(this, board, prefs, s, canvasW, boardH, dockTop);
         if (settingsCat >= 0) showSettings(settingsCat);
     }
 
@@ -4014,6 +4016,7 @@ public class Main extends Activity {
         {"carplay", "CarPlay", "phone_iphone"}, {"web", "Navegador web", "public"}, {"files", "Archivos", "folder"},
         {"nav_home", "Ir a Casa", "location_on"}, {"nav_work", "Ir a Trabajo", "directions_car"},
         {"obd", "Vehículo (OBD-II)", "car_repair"},
+        {"appwin", "Ventana de app", "add_circle"},
         {"settings", "Ajustes", "settings"}, {"apps", "Apps", "apps"},
     };
 
@@ -7551,6 +7554,7 @@ public class Main extends Activity {
         else if ("nav_home".equals(id)) navigateSavedSlot("nav_home", "Casa");
         else if ("nav_work".equals(id)) navigateSavedSlot("nav_work", "Trabajo");
         else if ("obd".equals(id)) openVehiclePanel();
+        else if ("appwin".equals(id)) AppWins.add(this);
         else openDrawer();
     }
 
@@ -9490,6 +9494,16 @@ public class Main extends Activity {
         if (root.getWidth() > 0) build(root.getWidth(), root.getHeight());
     }
 
+    void rebuildHome() { rebuild(); }
+
+    boolean settingsOpenHome() { return settingsView != null && settingsCat == C_HOME; }
+
+    void refreshHomeSettings() { showSettings(C_HOME); }
+
+    ImageView makeIcon(String name, float size) { return icon(name, size); }
+
+    void pickInstalledApp(String title, TargetCb cb) { pickApp(title, null, null, true, cb); }
+
     private void applyAccent() {
         RED = prefs.getInt("accent", 0xFFFE3211);
         int r = (RED >> 16) & 255, g = (RED >> 8) & 255, b = RED & 255;
@@ -11272,6 +11286,17 @@ public class Main extends Activity {
             new IntCb() { public void on(int i) {
                 prefs.edit().putString("clock", i == 1 ? "12" : i == 2 ? "24" : "auto").apply(); updateClock(); showSettings(settingsCat);
             }});
+        LinearLayout aw = section(body, "Ventanas de apps");
+        row(aw, "Añadir una ventana", "Abre otra app dentro de una tarjeta que puedes mover y agrandar. Arrastra la barra de título para moverla y la esquina inferior derecha para cambiar el tamaño. Hace falta root y Android 8 o superior.",
+            null, new Runnable() { public void run() { AppWins.add(Main.this); } });
+        java.util.List<AppWins.Rec> wins = AppWins.list(prefs);
+        for (int i = 0; i < wins.size(); i++) {
+            final AppWins.Rec rec = wins.get(i);
+            String name = rec.component == null || rec.component.length() == 0 ? I18n.t("Sin app") : labelOf(rec.component);
+            row(aw, name, "Cambiar la app o cerrar la ventana", null, new Runnable() { public void run() {
+                AppWins.edit(Main.this, rec.id);
+            }});
+        }
         // 2.22: pantalla en reposo (#27, #28), apagada por defecto
         LinearLayout idl = section(body, "Pantalla en reposo");
         final boolean idleOn = prefs.getBoolean("idle_on", false);
